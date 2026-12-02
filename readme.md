@@ -11,7 +11,7 @@
 * [scriptc](https://github.com/vercel-labs/scriptc) <br/> <sub>TypeScript-to-Native Compiler</sub>
 * [tslog](https://github.com/fullstack-build/tslog) <br/> <sub>📝 tslog - Universal Logger for TypeScript and JavaScript</sub>
 * [nebula-cms](https://github.com/Snugug/nebula-cms) <br/> <sub>A native CMS for Astro</sub>
-* [jasy](https://github.com/jasy-pdf/jasy) <br/> <sub>Monorepo including CLI, jasy-pdf and ZUGFeRD/XRechnung engine</sub>
+* [jasy](https://github.com/jasy-pdf/jasy) <br/> <sub>PDFs and ZUGFeRD / XRechnung e-invoices in pure TypeScript: a declarative layout engine with real pagination, Vue, React and Nuxt bindings, and a validator CLI. No headless browser, no Java.</sub>
 * [harmony](https://github.com/kellnerd/harmony) <br/> <sub>Music Metadata Aggregator and MusicBrainz Importer</sub>
 * [tinypdf](https://github.com/Lulzx/tinypdf) <br/> <sub>Minimal PDF creation library. <400 LOC, zero dependencies, makes real PDFs.</sub>
 * [eslint-plugin-preact-signal-patterns](https://github.com/DracoRunner/eslint-plugin-preact-signal-patterns) <br/> <sub>ESLint rules for Preact Signals best practices - promotes signal passing convention and reactive components</sub>
@@ -24,7 +24,7 @@
 * [radashi](https://github.com/radashi-org/radashi) <br/> <sub>The modern, community-first TypeScript toolkit with all of the fast, readable, and minimal utility functions you need. Type-safe, dependency-free, tree-shakeable, fully tested.</sub>
 * [ky](https://github.com/sindresorhus/ky) <br/> <sub>🌳 Tiny & elegant JavaScript HTTP client based on the Fetch API</sub>
 * [pretch](https://github.com/EGAMAGZ/pretch) <br/> <sub>A lightweight and flexible fetch enhancement library that works with vanilla JavaScript, React, and Preact.</sub>
-* [quikdown](https://github.com/deftio/quikdown) <br/> <sub>Fast, secure markdown parser with bidirectional HTML conversion, plugin system, and live editor.    Zero dependencies, XSS-safe by default.  ~17KB core / 100KB editor.</sub>
+* [quikdown](https://github.com/deftio/quikdown) <br/> <sub>Fast, secure markdown parser with bidirectional HTML conversion, plugin system, and live editor.    Zero dependencies, XSS-safe by default.  ~18KB core / ~125KB editor.</sub>
 * [snarkdown](https://github.com/developit/snarkdown) <br/> <sub>:smirk_cat: A snarky 1kb Markdown parser written in JavaScript</sub>
 * [signals-persist](https://github.com/qingzhoufeihu/signals-persist) <br/> <sub>Help people who use preact signals to persist data to the browser's local/session storage.</sub>
 * [flat](https://github.com/hughsk/flat) <br/> <sub>:steam_locomotive: Flatten/unflatten nested Javascript objects</sub>
@@ -36,7 +36,7 @@
 * [vite-plugin-bundlesize](https://github.com/drwpow/vite-plugin-bundlesize) <br/> <sub>null</sub>
 * [tinyglobby](https://github.com/SuperchupuDev/tinyglobby) <br/> <sub>A fast and minimal alternative to globby and fast-glob</sub>
 * [stricli](https://github.com/bloomberg/stricli) <br/> <sub>Build complex CLIs with type safety and no dependencies</sub>
-* [fontaine](https://github.com/unjs/fontaine) <br/> <sub>Automatic font fallback based on font metrics</sub>
+* [fontaine](https://github.com/made-in-common/fontaine) <br/> <sub>Automatic font fallback based on font metrics</sub>
 * [snapshot](https://github.com/supabase-community/snapshot) <br/> <sub>Capture a snapshot (or subset) of your Postgres database whilst transforming the data.</sub>
 * [copycat](https://github.com/supabase-community/copycat) <br/> <sub>Generate deterministic fake values: The same input will always generate the same fake-output.</sub>
 * [rou3](https://github.com/h3js/rou3) <br/> <sub>🌳 Lightweight and fast rou(ter) for JavaScript</sub>
@@ -61,7 +61,7 @@
 * [nano-staged](https://github.com/usmanyunusov/nano-staged) <br/> <sub>Tiny tool to run commands for modified, staged, and committed files in a GIT repository.</sub>
 * [ufo](https://github.com/unjs/ufo) <br/> <sub>🔗 URL utils for humans</sub>
 * [defu](https://github.com/unjs/defu) <br/> <sub>🌊 Assign default properties recursively</sub>
-* [ts-pattern](https://github.com/gvergnaud/ts-pattern) <br/> <sub>🎨 The exhaustive Pattern Matching library for TypeScript, with smart type inference.</sub>
+* [ts-pattern](https://github.com/gvergnaud/ts-pattern) <br/> <sub>�� The exhaustive Pattern Matching library for TypeScript, with smart type inference.</sub>
 * [knip](https://github.com/webpro-nl/knip) <br/> <sub>✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!</sub>
 * [rosetta](https://github.com/lukeed/rosetta) <br/> <sub>A general purpose internationalization library in 292 bytes</sub>
 * [classcat](https://github.com/jorgebucaran/classcat) <br/> <sub>Build a class attribute string quickly</sub>
